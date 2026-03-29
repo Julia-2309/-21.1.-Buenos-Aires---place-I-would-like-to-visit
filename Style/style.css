@@ -1,0 +1,10 @@
+#header {color: #5a1c06;}
+#header {font-size: 30px; text-align: center;}
+body {background-color: rgb(248, 249, 221);}
+body {font-family: Calibri; color: #5a1c06;}
+nav a {color: rgb(30, 148, 158);}
+.address {color: rgb(190, 101, 41);}
+.image {display: inline-block; text-align: center; vertical-align: top}  
+.image img {display: block; width: 400px; height: 500px}
+.image figcaption {font-size: 18px; margin-top: 20px}
+*{font: size 18px;}
